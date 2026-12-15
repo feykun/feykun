@@ -11,11 +11,11 @@ Research interests
 * Atom–photon interfaces and quantum networks
 * Structured light and nanophotonics
 
-Academic background
+## Academic background
 
-* PhD in Physics, Sorbonne Université | 2026–present
-* Quantum Engineering, ENS–PSL | 2024–2026 (Master’s phase)
-* BSc in Physics, Bilkent University | 2024
+- **PhD in Physics**, Sorbonne Université | 2026–present
+- **MSc in Quantum Engineering**, ENS–PSL | 2024–2026
+- **BSc in Physics**, Bilkent University | 2020–2024
 
 My previous research spans nanofiber-based quantum memories, solid-state quantum emitters, wavefront shaping and coherent light propagation in complex media.
 
