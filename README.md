@@ -1,24 +1,25 @@
-# Sarp Feykun Sener
+# Sarp Feykun SENER
 
-PhD student in experimental quantum optics at **Laboratoire Kastler Brossel (LKB), Sorbonne Université**, Paris, France.
+PhD student in experimental quantum optics and atomic physics at Laboratoire Kastler Brossel (LKB), Sorbonne Université, Paris, France.
 
-I work in the Quantum Networks group on interfacing individual neutral atoms with nanophotonic structures, with a focus on optical tweezers, photonic-crystal waveguides and waveguide QED.
+I am currently building an experimental platform based on individual neutral atoms coupled to photonic-crystal waveguides. The research aims to exploit strong light–matter interactions in the waveguide QED regime to engineer photon–photon interactions and realize non-Gaussian photonic quantum operations, towards new architectures for photonic quantum information processing and quantum networks.
 
-## Research interests
+Research interests
 
-- Cold atoms and atom–photon interfaces
-- Waveguide quantum electrodynamics and quantum networks
-- Optical tweezers, structured light and beam shaping
-- Nanophotonics and light–matter interactions
+* Waveguide quantum electrodynamics
+* Quantum nonlinear optics and photon–photon interactions
+* Atom–photon interfaces and quantum networks
+* Structured light and nanophotonics
 
-## Background
+Academic background
 
-- **PhD in Physics**, Sorbonne Université | 2026–present
-- **Quantum Engineering**, ENS–PSL | 2024–2026 (Master's phase)
-- **BSc in Physics**, Bilkent University | 2024
+* PhD in Physics, Sorbonne Université | 2026–present
+* Quantum Engineering, ENS–PSL | 2024–2026 (Master’s phase)
+* BSc in Physics, Bilkent University | 2024
 
-My previous research includes nanofiber-based quantum memories, solid-state quantum emitters and wavefront shaping in scattering media.
+My previous research spans nanofiber-based quantum memories, solid-state quantum emitters, wavefront shaping and coherent light propagation in complex media.
 
-## Links
+Links
 
 [ORCID](https://orcid.org/0009-0002-5782-4425) · [LinkedIn](https://www.linkedin.com/in/feykun-sener/)
+
