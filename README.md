@@ -14,7 +14,7 @@ I work in the Quantum Networks group on interfacing individual neutral atoms wit
 ## Background
 
 - **PhD in Physics**, Sorbonne Université | 2026–present
-- **Quantum Engineering PhD Track**, ENS–PSL | 2024–2026 (Master's phase)
+- **Quantum Engineering**, ENS–PSL | 2024–2026 (Master's phase)
 - **BSc in Physics**, Bilkent University | 2024
 
 My previous research includes nanofiber-based quantum memories, solid-state quantum emitters and wavefront shaping in scattering media.
